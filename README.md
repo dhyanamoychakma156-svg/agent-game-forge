@@ -1,7 +1,7 @@
 <p align="center">
   <img src="apps/web/public/agf-banner.png" alt="Agent Game Forge" width="640" />
 </p>
-
+ 
 <p align="center">
   <b>The local-first, bring-your-own-agent 2D game IDE.</b><br/>
   Codex or Claude Code drives. Web today, Godot and Unity on the roadmap.
